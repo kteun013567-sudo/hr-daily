@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
+ "id": "hr-daily",
+ "name": "인사팀 Daily Newsletter",
+ "cover_word": "HR",
+ "description": "노동법·고용 규제, 금융권 인사·조직, HR 트렌드, 임금·보상·조직문화 소식을 평일 오전 8시에 정리합니다.",
  "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "team": "하나캐피탈 인사팀",
+ "news_title": "HR 동향",
  "data_tab": false,
  "telegram": "",
  "send_at": "08:00",
- "web_url": "",
+ "web_url": "https://kteun013567-sudo.github.io/hr-daily",
  "hub_url": ""
 }
